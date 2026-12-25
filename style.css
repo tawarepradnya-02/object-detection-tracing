@@ -1,0 +1,173 @@
+
+/* MAIN APPLICATION */
+.stApp {
+    background: #0B1220;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+}
+
+.block-container {
+    max-width: 1350px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background: #111D31;
+    border-right: 1px solid #263B59;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #F1F5F9;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(
+        120deg,
+        #142D4D,
+        #1D4268,
+        #26365F
+    );
+    padding: 42px;
+    border-radius: 22px;
+    border: 1px solid #36577D;
+    margin-bottom: 35px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+.hero-tag {
+    color: #93C5FD;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    color: #FFFFFF !important;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.hero h1 span {
+    color: #60A5FA;
+}
+
+.hero p {
+    color: #E2E8F0 !important;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+.hero-note {
+    color: #BFDBFE;
+    margin-top: 22px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* HEADINGS */
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    color: #FFFFFF !important;
+}
+
+.stApp p,
+.stApp label {
+    color: #DCE6F4;
+}
+
+/* METRIC CARDS */
+[data-testid="stMetric"] {
+    background: #17263D;
+    border: 1px solid #304764;
+    padding: 20px;
+    border-radius: 16px;
+    min-height: 120px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #B8CBE3 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #FFFFFF !important;
+}
+
+/* FEATURE CARDS */
+.feature-card {
+    background: linear-gradient(
+        145deg,
+        #172941,
+        #1B2D49
+    );
+    border: 1px solid #304B6D;
+    border-radius: 18px;
+    padding: 27px;
+    min-height: 210px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    border-color: #60A5FA;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.feature-icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    color: #FFFFFF !important;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #C7D5E8 !important;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.feature-card span {
+    color: #93C5FD;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* ALERTS */
+.stAlert {
+    border-radius: 12px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: #A9BDD5;
+    padding: 25px;
+    margin-top: 35px;
+    border-top: 1px solid #263B59;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
