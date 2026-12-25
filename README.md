@@ -1,4 +1,3 @@
-
 # Object Detection Tracing
 
 An AI-powered object detection, tracking and road damage monitoring system developed using Python, YOLO, OpenCV and Streamlit.
